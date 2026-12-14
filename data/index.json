@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "updated": "2026-11-10T19:42:42Z",
+  "updated": "2026-12-14T11:01:01Z",
   "sig_sets": [
     {
       "id": "glibc_2.27_aarch64_linux_gcc",
@@ -431,6 +431,16 @@
       "compiler": "gcc-11",
       "file": "musl_1.2.4_x64.json",
       "sig_count": 1798
+    },
+    {
+      "id": "musl_1.2.6_amd64_linux_unknown",
+      "library": "musl",
+      "version": "1.2.6",
+      "arch": "amd64",
+      "platform": "linux",
+      "compiler": "unknown",
+      "file": "musl_1_2_6_amd64_linux.json",
+      "sig_count": 1226
     },
     {
       "id": "openssl_1.0.2g_amd64_linux_gcc",
